@@ -1,0 +1,1 @@
+`.git/modules/x/config` remove `mirror`, add `fetch = +refs/heads/*:refs/remotes/origin/*`
